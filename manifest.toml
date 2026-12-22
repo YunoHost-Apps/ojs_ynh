@@ -7,7 +7,7 @@ name = "OJS"
 description.en = "Software to manage scholarly journals"
 description.fr = "Logiciel pour gérer des revues scientifiques"
 
-version = "3.5.0-6~ynh2"
+version = "3.5.0-7~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -19,7 +19,7 @@ userdoc = "https://docs.pkp.sfu.ca/"
 code = "https://github.com/pkp/ojs"
 
 [integration]
-yunohost = ">= 12.0.9"
+yunohost = ">= 12.1.0"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
