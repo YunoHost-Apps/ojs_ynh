@@ -206,8 +206,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://pkp.sfu.ca/ojs/download/ojs-3.5.0-6.tar.gz"
-    sha256 = "f5b85703b06e45cc82e56ef72b0a8f42a2f75237e5204dbd0146d9730a627c97"
+    url = "https://pkp.sfu.ca/ojs/download/ojs-3.5.0-7.tar.gz"
+    sha256 = "75bccc599229c203d7c27d841c5fdb44c1175c9f51b1c016524cda8f137cf70a"
 
     [resources.system_user]
     allow_email = true
